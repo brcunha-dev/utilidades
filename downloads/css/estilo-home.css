@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+
+main{
+    width: 500px;
+    background-color: grey;
+    margin: auto;
+    padding-top: 20px;
+}
+
+ul{
+    list-style-position: inside;
+}
