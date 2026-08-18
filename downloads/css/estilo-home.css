@@ -1,13 +1,14 @@
 @charset "UTF-8";
 
-
-main{
-    width: 500px;
-    background-color: grey;
-    margin: auto;
-    padding-top: 20px;
+body{
+    background-color: var(--bg-fundo);
 }
 
-ul{
-    list-style-position: inside;
+main{
+    background-color: var(--bg-card);
+}
+
+section{
+    /* padding: 10px; */
+    margin: 10px;
 }

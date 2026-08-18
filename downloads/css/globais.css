@@ -5,3 +5,11 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+:root{
+    --bg-fundo: #0f172a;
+    --bg-card: #1e293b;
+    --bg-destaque: #38bdf8;
+    --bg-btn: #0284c7;
+    
+}
